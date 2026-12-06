@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Practica SVG</h1>
+    <svg width="1270" height="500">
+        <rect x="0" y="0" width="100%" height="75%" fill="#FF771A">
+            <!--Utilice animate para cambiar el color del cielo de amanecer a anochecer-->
+            <animate attributeName="fill" from="#FF771A" to="#242B8C" dur="20s" repeatCount="indefinite" />
+        </rect>
+
+        <rect y="300" width="100%" height="100%" fill="green" />
+
+        <!--Sol-->
+        <g>
+            <!--Utilice G, para agrupar al sol, path para marcar la ruta que debia seguir el sol y animateMotion para colocar el tiempo de la animacion-->
+            <path id="camino" d="M0,0 C80,10 160,-600 1350,50" stroke="none" fill="none" />
+            <circle cx="50" cy="260" r="40" fill="#FF481A">
+                <!--Utilice animate para cambiar el color del sol al color de la luna-->
+                <animate id="sol" attributeName="fill" from="#FF481A" to="aliceblue" dur="20s"
+                    repeatCount="indefinite" />
+            </circle>
+
+            <animateMotion dur="20s" repeatCount="indefinite">
+                <mpath href="#camino" />
+            </animateMotion>
+        </g>
+        <!--Nube 1-->
+        <!--Utilice animate, para cambiar la posicion horizontal de los circulos, para que simularan el movimiento de las nubes-->
+        <circle cx="150" cy="100" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="150" to="200" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="150" cy="100" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="150" to="200" dur=20s repeatCount="indefinite" />
+        </circle>
+        <circle cx="180" cy="100" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="180" to="230" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="220" cy="100" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="220" to="270" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="200" cy="100" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="200" to="250" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <!--Nube 2-->
+        <circle cx="500" cy="150" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="500" to="550" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="500" cy="150" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="500" to="550" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="530" cy="150" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="530" to="580" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="570" cy="150" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="570" to="620" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="550" cy="150" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="550" to="600" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <!--Nube 3-->
+        <circle cx="850" cy="90" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="850" to="900" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="850" cy="90" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="850" to="900" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="880" cy="90" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="880" to="930" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="920" cy="90" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="920" to="970" dur="20s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="900" cy="90" r="40" fill="aliceblue">
+            <animate attributeName="cx" from="900" to="950" dur="20s" repeatCount="indefinite" />
+        </circle>
+
+
+        <!--Casa
+        Utilice G, para agrupar los elementos de la casa-->
+
+        <g>
+            <rect x="900" y="220" width="250" height="191" fill="lightblue" stroke="black" stroke-width="4" />
+            <rect x="993" y="313" width="65" height="96" fill="red" stroke="black" stroke-width="4" />
+            <circle cx="1005" cy="370" r="5" fill="yellow" stroke="black" stroke-width="2" />
+            <polygon points="120,50 250,150 -2,150" fill="orange" stroke="black" stroke-width="3"
+                transform="translate(900,70)" />
+            <rect x="1060" y="229" width="80" height="65" fill="aliceblue" stroke="black" stroke-width="4">
+                <animate attributeName="fill" from="aliceblue" to="yellow" dur="20s" repeatCount="indefinite" />
+            </rect>
+            <rect x="910" y="229" width="80" height="65" fill="aliceblue" stroke="black" stroke-width="4">
+                <animate attributeName="fill" from="aliceblue" to="yellow" dur="20s" repeatCount="indefinite" />
+            </rect>
+        </g>
+            <!-- Mascota 
+             Utilice g para agrupar todas las partes del Oso y path para marcar la ruta que iba a seguir, animateMotion para el tiempo y las veces que se iba a repetir la animacion-->
+
+            <g transform="translate(120,200)">
+                <path id="caminoOso" d="M0,0 C800,100 60,60 10,5" stroke="none" fill="none" />
+                <circle cx="260" cy="70" r="18" fill="brown" stroke="black" stroke-width="2" />
+                <circle cx="260" cy="70" r="10" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="330" cy="70" r="18" fill="brown" stroke="black" stroke-width="2" />
+                <circle cx="330" cy="70" r="10" fill="black" stroke="black" stroke-width="2" />
+                <!-- Cara -->
+                <circle cx="295" cy="100" r="35" fill="brown" stroke="black" stroke-width="2" />
+                <circle cx="295" cy="97" r="10" fill="brown" stroke="black" stroke-width="2" />
+                <circle cx="295" cy="95" r="3" fill="red" stroke="black" stroke-width="2" />
+                <circle cx="280" cy="85" r="10" fill="white" stroke="black" stroke-width="2" />
+                <circle cx="310" cy="85" r="10" fill="white" stroke="black" stroke-width="2" />
+                <circle cx="310" cy="85" r="3" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="280" cy="85" r="3" fill="black" stroke="black" stroke-width="2" />
+                <!-- Cuerpo -->
+                <circle cx="295" cy="170" r="60" fill="brown" stroke="black" stroke-width="2" />
+                <circle cx="250" cy="120" r="16" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="335" cy="120" r="16" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="255" cy="220" r="16" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="340" cy="220" r="16" fill="black" stroke="black" stroke-width="2" />
+                <circle cx="295" cy="170" r="40" fill="black" stroke="black" stroke-width="2" />
+                <animateMotion dur="20s" repeatCount="indefinite">
+                    <mpath href="#caminoOso" />
+                </animateMotion>
+            </g>
+            <!--Panal de miel Utilice g para agrupar los elementos que conforman el panal de miel-->
+            <g>
+                <ellipse cx="290" cy="280" rx="60" ry="65" fill="gold" stroke="black" stroke-width="4" />
+                <ellipse cx="290" cy="300" rx="6" ry="6" fill="black" />
+                <ellipse cx="290" cy="245" rx="50" ry="15" fill="none" stroke="black" stroke-width="4" />
+                <ellipse cx="290" cy="260" rx="60" ry="16" fill="none" stroke="black" stroke-width="4" />
+                <ellipse cx="290" cy="300" rx="60" ry="17" fill="none" stroke="black" stroke-width="4" />
+                <ellipse cx="290" cy="315" rx="50" ry="16" fill="none" stroke="black" stroke-width="4" />
+            </g>
+    </svg>
+</body>
+</html>

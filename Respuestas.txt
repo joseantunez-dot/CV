@@ -1,0 +1,85 @@
+ENCABEZADOS
+1.-¿Que diferencia existe entre <h1> y <h2>?
+La etiqueta h1 es el titulo, el encabezado de una pagina web, mientras que la etiqueta h2 es el subtitulo,
+2. ¿Cuántos niveles de encabezados existen en HTML?
+6 niveles
+3. ¿Es recomendable utilizar <h1> solamente para cambiar el tamaño del texto? ¿Por qué?
+No, la etiqueta h1 es un encabezado, para cambiar el tamaño del texto lo podemos hacer con css, o con los atributos de una etiqueta de parrafo, pero colocar un h1 solo para cambiar tamaño afectaria la estructura de nuestra pagina.
+
+LISTAS
+1. ¿Qué significa <ul>? Unordered List, crea una lista de elementos que no tienen una sequencia especifica, como menus, listas de categorias o un grupo donde le orden no importa
+2. ¿Qué significa <ol>? Ordered List, Crea una lista donde los elementos siguen una secuencia, se usa para instrucciones, rankings, pasos en un proceso 
+3. ¿Para qué sirve <li>? Li(list item) Representa cada entrada individual dentro de un ol o ul, no puede estar solas, debe colocarse dentro de uno de los contenedores listados.
+4. ¿Cuál es la diferencia entre una lista ordenada y una lista no ordenada?
+ Una lista no ordenada siempre esta marcada con viñetas y se usa para listar cosas que no ocupan una secuencia, en cambio la lista ordenada, los elementos se marcan con numeros, esto se utiliza cuando hay algun proceso a seguir 
+5. ¿En qué situación utilizarías <ul>? Cuando mostrare alguna caracteristica
+6. ¿En qué situación utilizarías <ol>? Cuando mencionare un proceso para realizar una tarea
+7. ¿Es posible colocar una lista dentro de otra lista? Investiga cómo se realiza y si es posible 
+integralo en tu CV. 
+Se coloca un elemento <ul> o <ol> dentro de un elemento <li> de otra lista, solo se pueden tener en 5 niveles
+
+IMAGENES
+1. ¿Para qué sirve src? Source, Define la ruta de la imagen
+2. ¿Para qué sirve alt? Alternative Text, da un texto alternativo que s emuestra si la imagen no se puede cargar
+3. ¿Qué sucede si la imagen no puede cargarse?
+aparece un icono de imagen sin cargar, pero si colocas alt, aparece ese icono y el texto que colocaste en el atributo alt
+4. ¿Qué diferencia existe entre alt y title? ALT describe el contenido de una imagen y title aporta informacion si colocas el cursor encima de la imagen
+5. ¿Por qué es importante utilizar alt? Aporta informacion cuando no se puede cargar la imagen y ayuda al motor de busqueda.
+
+ENLACES
+1. ¿Qué función tiene la etiqueta <a>? La etiqueta a, sirve para convertir texto en enlaces
+2. ¿Para qué sirve el atributo href? Este atributo de la etiqueta <a> define la direccion de destino 
+3. ¿Para qué sirve target="_blank"? este atributo, abre el enlace en otra pestaña
+4. ¿Cuál es la diferencia entre un enlace interno y un enlace externo? Los enlaces internos apuntan a secciones dentro de la misma pagina, mientras que los externos llevan a otro dominio
+5. ¿Cómo se puede crear un enlace hacia otra parte de la misma página? Asignar un id al destino y creas el enlace con el href="#id
+
+NAVEGACION
+1. ¿Para qué sirve el atributo id? sirve para identificar un elemento de manera unica dentro de una pagina
+2. ¿Qué significa href="#acerca"? tienes un enlace que te llevara a la seccion o elemento que tiene ese id, el navegador busca el elemento con ese id
+3. ¿Qué ocurre cuando se selecciona ese enlace? Al hacerle clic, la pagina se desplaza automaticamente hasta esa seccion  
+4. ¿Puede haber dos elementos con el mismo id? No porque se rompe la unicidad y causaria conflictos, ya que ese id debe ser unico
+
+TABLAS
+1. ¿Para qué sirve <table>? 
+Define una tabla, es el contenedor que agrupa filas y columnas
+2. ¿Qué representa <tr>? 
+La etiqueta Table Row representa una fila dentro de la tabla, cada fila contiene celdas
+3. ¿Qué diferencia existe entre <th> y <td>? 
+<th> Table Header es la celda de encabezado, se muestra en negritas y centrada, mientras que <td> Table Data es la celda de los datos
+4. ¿Qué representa una fila? 
+Es la linea horizontal de la tabla que contiene varias celdas, la etiqueta <tr>
+5. ¿Qué representa una columna? Es el conjunto vertical de celdas
+6. ¿En qué situaciones es adecuado utilizar una tabla? 
+7. ¿Sería correcto utilizar una tabla únicamente para acomodar visualmente una página? 
+Explica. No seria lo correcto, ya que es dificil la accesibilidad, complica el mantenimiento de codigo y en las tablas deben de haber datos, no diseños, ademas de que yya hay tecnologias mas modernas para diseñar
+
+SEMANTICA
+1. ¿Qué significa que una etiqueta sea semántica?
+Describe el significado del contenido que encierra 
+2. ¿Para qué sirve <header>? 
+Representa la cabecera de una pagina o seccion, suele estar en logotipos, menus principales
+3. ¿Para qué sirve <nav>? 
+Define el bloque de navegacion, contiene enlaces internos o externos que permiten moverse en la pagina
+4. ¿Para qué sirve <main>? 
+Señala el contenido principal de la pagina, solo debe haber un main por contenido
+5. ¿Para qué sirve <section>?
+Agrupa el contenido relacionado con un bloque tematico
+6. ¿Para qué sirve <footer>? 
+Es el pie de pagina y contiene informacion de cierre, derechos de autor, enlaces secundarios, contacto
+7. ¿Qué ventaja tiene utilizar estas etiquetas en lugar de colocar todo el contenido 
+directamente dentro de <body>? 
+Te da una mayor estructura en una pagina, aparte de que el codigo es mas facil de leer y ayuda a la comprencion del SEO
+
+AUDIO Y VIDEO
+1. ¿Para qué sirve controls? 
+El atributo controls muestra los controles predeterminados de navegacion como play, pausa, volumen y barra de progreso
+2. ¿Para qué sirve <source>? 
+Especifica archivos alternativos para audio y videos, el navegador elige el primero que pueda reproducir
+3. ¿Qué indica el atributo type? 
+Define el Formato MIME del archivo y ayuda al navegador si puede reproducir el archivo antes de descargarlo 
+4. ¿Qué diferencia existe entre <audio> y <video>? 
+uno solo reproduce audio mientras que el otro video, en la etiqueta video podemos usar atributos como lo son width y height
+5. ¿Qué otros atributos pueden utilizar estas etiquetas? Menciona al menos tres. 
+autoplay: El contenido se reproduce automáticamente al cargar la página.
+loop: Reproduce el archivo en bucle infinito.
+muted: Inicia el contenido sin sonido.
